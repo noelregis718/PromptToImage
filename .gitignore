@@ -173,3 +173,8 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 .DS_Store
+
+# Fine-tuning and large files
+model/
+StableDiffusion_Final_project_slides.pdf
+file_sizes.txt

@@ -65,3 +65,12 @@ uvicorn app:app --host 0.0.0.0 --port 8000
 
 ```bash
 streamlit run app.py
+```
+
+---
+
+## 👨‍💻 Author
+
+- **Name:** Noel Regis
+- **Email:** [noelregis718@gmail.com](mailto:noelregis718@gmail.com)
+- **GitHub:** [noelregis718](https://github.com/noelregis718)
